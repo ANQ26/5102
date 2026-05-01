@@ -1,0 +1,74 @@
+# 递归免疫智能体系统 - 依赖文件
+# 递归免疫智能体系统 (Recursive Immune Agent System)
+# =====================================================
+
+# 核心依赖
+# --------
+openai>=1.0.0
+# 用于与OpenAI API交互，支持gpt-4, gpt-3.5-turbo等模型
+
+# 开发和测试依赖（可选）
+# ----------------------
+pytest>=7.0.0
+# 用于运行测试
+
+pytest-cov>=4.0.0
+# 用于测试覆盖率分析
+
+black>=23.0.0
+# 用于代码格式化
+
+ruff>=0.1.0
+# 用于代码 linting
+
+mypy>=1.0.0
+# 用于类型检查
+
+# 性能分析（可选）
+# --------------
+line-profiler>=4.0.0
+# 用于代码性能分析
+
+memory-profiler>=0.60.0
+# 用于内存使用分析
+
+# 可视化（可选）
+# -----------
+matplotlib>=3.7.0
+# 用于数据可视化
+
+seaborn>=0.13.0
+# 用于统计可视化
+
+plotly>=5.18.0
+# 用于交互式可视化
+
+# 数据处理（可选）
+# -------------
+pandas>=2.0.0
+# 用于数据处理和分析
+
+numpy>=1.24.0
+# 用于数值计算
+
+# 额外的LLM提供商支持（可选）
+# ------------------------
+# anthropic>=0.7.0  # Claude API支持
+# cohere>=4.0.0      # Cohere API支持
+
+# 说明
+# ----
+# 1. 核心依赖：openai 是必需的，用于与LLM交互
+# 2. 安装核心依赖：pip install openai
+# 3. 安装所有依赖：pip install -r requirements.txt
+# 4. 建议使用虚拟环境：
+#    python -m venv venv
+#    source venv/bin/activate  # Linux/Mac
+#    venv\Scripts\activate     # Windows
+#    pip install -r requirements.txt
+
+# 最低Python版本要求
+# -----------------
+# Python >= 3.9
+# 
+# 建议使用 Python 3.10+ 以获得最佳体验
